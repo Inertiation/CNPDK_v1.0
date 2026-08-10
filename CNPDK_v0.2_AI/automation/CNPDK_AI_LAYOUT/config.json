@@ -1,0 +1,32 @@
+{
+  "paths": {
+    "klayout_executable": "auto",
+    "drc_deck": "../../KLayout/tech/CNPDK/drc/CNIC_PDK_DRC.lydrc",
+    "lvs_deck": "../../KLayout/tech/CNPDK/lvs/CNIC_PDK_LVS.lylvs",
+    "pcell_directory": "../../KLayout/tech/CNPDK/pymacros",
+    "source_netlist": "input/netlist",
+    "lvs_reference": "input/TOP_reference.cir",
+    "output_directory": "layout_runs"
+  },
+  "deepseek": {
+    "enabled": true,
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-pro",
+    "timeout_seconds": 240,
+    "api_key_environment_variable": "DEEPSEEK_API_KEY"
+  },
+  "layout": {
+    "candidate_count": 10,
+    "max_lvs_repair_attempts": 3,
+    "max_repair_candidates": 3,
+    "process_timeout_seconds": 300,
+    "engineer_prompt": ""
+  },
+  "verification": {
+    "mim_capacitance_relative_tolerance": 0.001
+  },
+  "scoring": {
+    "target_utilization": 0.35,
+    "target_clearance_um": 5.0
+  }
+}

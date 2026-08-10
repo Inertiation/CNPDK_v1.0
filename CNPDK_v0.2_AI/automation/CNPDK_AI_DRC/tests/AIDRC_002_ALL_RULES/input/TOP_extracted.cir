@@ -1,0 +1,17 @@
+* CNPDK extracted by KLayout
+
+* cell TOP
+* pin IN
+* pin OUT
+* pin VDD
+* pin VSS
+.SUBCKT TOP IN OUT VDD VSS
+* device instance $1 r0 *1 11.658,0.248 CNPDK_MIMCAP
+C$1 OUT VSS 2.08e-13 CNPDK_MIMCAP
+* device instance $2 r270 *1 5.354,3.658 CNPDK_RPPOLY
+R$2 OUT \$5 1244 CNPDK_RPPOLY
+* device instance $3 r0 *1 1.298,-5.276 CNPDK_NMOS
+M$3 \$5 IN VSS VSS CNPDK_NMOS L=2U W=4U AS=2.08P AD=2.08P PS=9.04U PD=9.04U
+* device instance $4 r0 *1 1.298,3.615 CNPDK_PMOS
+M$4 \$5 IN VDD VDD CNPDK_PMOS L=2U W=4U AS=2.08P AD=2.08P PS=9.04U PD=9.04U
+.ENDS TOP

@@ -1,0 +1,46 @@
+{
+  "paths": {
+    "klayout_executable": "auto",
+    "python_executable": "auto",
+    "technology_file": "../../KLayout/tech/CNPDK/CNPDK.lyt",
+    "layer_properties_file": "../../KLayout/tech/CNPDK/CNPDK.lyp",
+    "drc_deck": "../../KLayout/tech/CNPDK/drc/CNIC_PDK_DRC.lydrc",
+    "lvs_deck": "../../KLayout/tech/CNPDK/lvs/CNIC_PDK_LVS.lylvs",
+    "pcell_directory": "../../KLayout/tech/CNPDK/pymacros",
+    "input_gds": "tests/AIDRC_004_COMPOSITE_NO_VIA_ARRAY/input/AIDRC_test_ALL_comp.gds",
+    "reference_netlist": "tests/AIDRC_004_COMPOSITE_NO_VIA_ARRAY/input/TOP_reference.cir",
+    "runs_directory": "runs"
+  },
+  "deepseek": {
+    "enabled": true,
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-pro",
+    "api_key_environment_variable": "DEEPSEEK_API_KEY",
+    "timeout_seconds": 60,
+    "retries": 2
+  },
+  "repair": {
+    "multi_plan_enabled": false,
+    "max_plans": 1,
+    "max_transactions_per_plan": 100,
+    "plan_safety_margins_um": [0.02, 0.07, 0.12],
+    "protect_power_width": true,
+    "protect_power_via_count": true,
+    "max_iterations": 100,
+    "candidates_per_iteration": 3,
+    "stagnation_limit": 3,
+    "safety_margin_um": 0.02,
+    "plan_strategy": "PRECISION_MIN_DRC_THEN_MIN_CHANGE",
+    "allow_rule_transition": true,
+    "temporary_drc_budget": 50,
+    "engineer_prompt": "",
+    "process_timeout_seconds": 300,
+    "allowed_layers": [
+      {"name": "M1", "layer": 34, "datatype": 0},
+      {"name": "VIA1", "layer": 35, "datatype": 0},
+      {"name": "M2", "layer": 36, "datatype": 0},
+      {"name": "VIA2", "layer": 38, "datatype": 0},
+      {"name": "M3", "layer": 42, "datatype": 0}
+    ]
+  }
+}
